@@ -1,0 +1,93 @@
+{
+  "news": [
+    {
+      "uid": "demo-02-1",
+      "entity": "IN-0001",
+      "at": "2026-12-30T09:42:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Triva opens a second chip design centre in Hyderabad",
+      "category": "Technology",
+      "country": "IN",
+      "body": "The new engineering team will work on monitoring systems for energy and transport customers."
+    },
+    {
+      "uid": "demo-02-2",
+      "entity": "IN-0002",
+      "at": "2026-12-30T09:08:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Navra completes the first stage of its solar expansion",
+      "category": "Energy",
+      "country": "IN",
+      "body": "Trial operations have begun at the first of two planned sites in Gujarat."
+    },
+    {
+      "uid": "demo-02-3",
+      "entity": "IN-0003",
+      "at": "2026-12-30T08:34:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Vedin expands its digital services for small businesses",
+      "category": "Finance",
+      "country": "IN",
+      "body": "The new portal brings invoices and payment records into one view."
+    },
+    {
+      "uid": "demo-02-4",
+      "entity": "IN-0004",
+      "at": "2026-12-30T08:00:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Koshi begins testing modular battery packs",
+      "category": "Automotive",
+      "country": "IN",
+      "body": "The pilot programme covers city buses and short-distance freight vehicles."
+    },
+    {
+      "uid": "demo-02-5",
+      "entity": "IN-0005",
+      "at": "2026-12-30T07:26:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Arvex updates its recycling capacity estimates",
+      "category": "Materials",
+      "country": "IN",
+      "body": "A review of processing lines shows more room for recovered material."
+    },
+    {
+      "uid": "demo-02-6",
+      "entity": "IN-0006",
+      "at": "2026-12-30T06:52:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Meyra adds network capacity in coastal districts",
+      "category": "Telecom",
+      "country": "IN",
+      "body": "The operator has connected the first group of additional towers."
+    },
+    {
+      "uid": "demo-02-7",
+      "entity": "IN-0001",
+      "at": "2026-12-30T06:18:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Triva and Meyra extend network monitoring pilot",
+      "category": "Technology",
+      "country": "IN",
+      "body": "The trial adds remote diagnostics across a second group of sites."
+    },
+    {
+      "uid": "demo-02-8",
+      "entity": "IN-0002",
+      "at": "2026-12-30T05:44:00Z",
+      "source": "Sample Newswire",
+      "url": null,
+      "title": "Navra starts work on an energy storage pilot",
+      "category": "Energy",
+      "country": "US",
+      "body": "Researchers will compare grid demand at different times of day."
+    }
+  ],
+  "country": ""
+}
