@@ -1,6 +1,6 @@
 # Bloom News Analytics
 
-Phase 2 · Function 18 · [Open the fictional demo](https://samapth-003.github.io/bloom-terminal/?module=18)
+Phase 2 · Function 18 · [Open the fictional demo](https://samapth-003.github.io/bloom-infrastructure/?module=18)
 
 Group articles by topic and count sources and distinct stories. Tone counts use a small English word list and do not resolve context, irony or negation.
 
@@ -28,4 +28,4 @@ Upstream data comes from [02](https://github.com/Samapth-003/bloom-financial-new
 
 
 
-[The integrated dashboard](https://github.com/Samapth-003/bloom-terminal) pins this package by commit. Test changes here first, update its pin, then rebuild the dashboard. Examples are fictional and for descriptive research only.
+[The integrated dashboard](https://github.com/Samapth-003/bloom-infrastructure/tree/main/terminal) includes this package. Test changes here, update the copy under `terminal/packages` and rebuild the dashboard. Examples are fictional and for descriptive research only.
