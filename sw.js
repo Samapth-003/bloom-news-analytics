@@ -1,5 +1,5 @@
 /* Keeps the page usable without a connection. The network comes first, so updates arrive at once. */
-const CACHE = "bloom-news-analytics-2.0.1";
+const CACHE = "bloom-news-analytics-2.0.2";
 const FILES = ["index.html","app.webmanifest","icon.svg","shared/bloom-core.js","shared/bloom-ui.js","shared/bloom-ui.css","src/index.js","src/kit.css","src/kit.js","src/lib.js","src/page.js","src/sample.json","src/words.js"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("bloom-news-analytics-") && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
