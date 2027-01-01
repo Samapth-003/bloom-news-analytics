@@ -1,31 +1,56 @@
 # Bloom News Analytics
 
-Phase 2 · Function 18 · [Open the fictional demo](https://samapth-003.github.io/bloom-infrastructure/?module=18)
+Function 18 of Bloom, a set of separate tools for Indian markets. This one works entirely on its own.
 
-Group articles by topic and count sources and distinct stories. Tone counts use a small English word list and do not resolve context, irony or negation.
+Tone, events, topics and repeated stories in Indian business news, company by company, in English and Hindi.
 
-## Run or import
+## What it does
 
-Use Node 20 or later. No external packages or account are required. Run from this checkout.
+- Tone that understands finance: a loss that narrows is good, a profit that falls is bad, and "no fraud" is not fraud
+- English, Hindi and Hindi typed in English letters
+- The words behind every label, so you can check it
+- Copies of one story from several sources grouped and counted once
+- Each article identified by company, so one report about two companies counts for both
+- Events such as orders, results, fund raising, penalties and resignations, and rupee amounts
+- Topics, sources, daily counts and words that are becoming more common
+
+## Use it
+
+**On a phone, tablet or computer.** Serve this folder from any web host, GitHub Pages included, and open `index.html`. Your browser can install it to the home screen, and it keeps working offline. Files you load stay on your device.
+
+**On your own computer.** With Node 22.13 or newer and nothing to install:
 
 ```sh
+npm start        # opens a local server and prints its address
 npm test
-node cli.js example.json
+node cli.js src/sample.json
 ```
+
+Opening `index.html` by double-clicking does not work, because browsers block script modules on `file://` pages. Use `npm start`.
+
+**From code.**
 
 ```js
-const bloom = require('./index.js')
-const data = require('./example.json')
-const {summary, records} = bloom.run(data)
-console.table(records)
+import { run } from "./src/index.js";
+const { summary, records, notes } = run(input);
 ```
 
-`node cli.js` also reads one input object on standard input. In a browser load `index.js` as a classic script and use `window.BloomModules["18"].run(data)`. The module has no storage or network side effects.
+`input` is `{ news, companies, instrument, category, source, country, days, asOf }`. `news` are function 02 records: `{ uid, instrument, title, summary, at, source: { name, url }, category, country }`. `companies` is `[{ key, name }]`. `tone`, `events` and `amounts` can be imported on their own.
 
-## Data contract
+## Data
 
-Upstream data comes from [02](https://github.com/Samapth-003/bloom-financial-news). Supply `news`, `country` as illustrated in [example.json](example.json). Use the `records` arrays from version 1 views and timezone-qualified timestamps. Dates in daily series use India time. Monetary amounts use INR unless labeled otherwise. Missing metrics use null. Invalid inputs may throw TypeError.
+The page opens with sample data: invented companies, prices and events, always labelled. Load a list of articles as CSV or JSON.
 
 
+## Files
 
-[The integrated dashboard](https://github.com/Samapth-003/bloom-infrastructure/tree/main/terminal) includes this package. Test changes here, update the copy under `terminal/packages` and rebuild the dashboard. Examples are fictional and for descriptive research only.
+| Path | Holds |
+|---|---|
+| `src/index.js` | The calculations. No network, storage or clock |
+| `src/page.js` | The page |
+| `src/lib.js`, `src/kit.js`, `src/kit.css` | File reading, statistics, forms and charts |
+| `shared/` | Unmodified copies of the Bloom contract files |
+| `server.js` | Optional server for the Bloom dashboard (`POST /v2/run`) |
+| `test/` | Tests, including published worked examples where there are any |
+
+For study and record keeping. Not investment or tax advice. It places no orders.
